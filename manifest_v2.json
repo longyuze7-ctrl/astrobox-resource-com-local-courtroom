@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "com.local.courtroom",
+    "restype": "quick_app",
+    "name": "逆转裁判五章版本（免费）",
+    "description": "逆转裁判完整五章版本，来自gbarom以及ndsrom",
+    "preview": [
+      "media/1000095061.png",
+      "media/1000095060.png",
+      "media/1000095062.png",
+      "media/1000095059.png",
+      "media/1000095058.png"
+    ],
+    "icon": "media/1000095042.webp",
+    "cover": "media/1000095043.png",
+    "author": [
+      {
+        "name": "dragon111",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "3.11.9",
+      "file_name": "downloads/逆转裁判-Pro版五章-3.11.9.rpk",
+      "versionCode": 55
+    }
+  },
+  "ext": {}
+}
