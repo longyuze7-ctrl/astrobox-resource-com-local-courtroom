@@ -9,10 +9,15 @@
       "media/1000095060.png",
       "media/1000095062.png",
       "media/1000095059.png",
-      "media/1000095058.png"
+      "media/1000095058.png",
+      "media/01-庭外调查.png",
+      "media/02-对话抉择.png",
+      "media/03-询问证人.png",
+      "media/05-提出异议.png",
+      "media/06-版权声明.png"
     ],
     "icon": "media/1000095042.webp",
-    "cover": "media/1000095043.png",
+    "cover": "media/02-封面-1500x1000.png",
     "author": [
       {
         "name": "dragon111",
@@ -22,10 +27,15 @@
   },
   "links": [],
   "downloads": {
+    "xmb9": {
+      "version": "3.11.10",
+      "file_name": "downloads/逆转裁判-标准版五章-3.11.10.release.rpk",
+      "versionCode": 56
+    },
     "xmb9p": {
-      "version": "3.11.9",
-      "file_name": "downloads/逆转裁判-Pro版五章-3.11.9.rpk",
-      "versionCode": 55
+      "version": "3.11.10",
+      "file_name": "downloads/逆转裁判-Pro版五章-3.11.10.release.rpk",
+      "versionCode": 56
     }
   },
   "ext": {}
